@@ -1,0 +1,79 @@
+[
+    {
+        "title": "Thriller",
+        "artist": "Michael Jackson",
+        "release_date": "1982",
+        "cover": "https:\/\/upload.wikimedia.org\/wikipedia\/en\/thumb\/5\/55\/Michael_Jackson_-_Thriller.png\/250px-Michael_Jackson_-_Thriller.png",
+        "genre": "Pop"
+    },
+    {
+        "title": "The Dark Side of the Moon",
+        "artist": "Pink Floyd",
+        "release_date": "1973",
+        "cover": "https:\/\/m.media-amazon.com\/images\/I\/61R7gJadP7L._UF1000,1000_QL80_.jpg",
+        "genre": "Progressive Rock"
+    },
+    {
+        "title": "Back in Black",
+        "artist": "AC\/DC",
+        "release_date": "1980",
+        "cover": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/thumb\/9\/92\/ACDC_Back_in_Black.png\/330px-ACDC_Back_in_Black.png",
+        "genre": "Hard Rock"
+    },
+    {
+        "title": "Hotel California",
+        "artist": "Eagles",
+        "release_date": "1976",
+        "cover": "https:\/\/upload.wikimedia.org\/wikipedia\/en\/thumb\/4\/49\/Hotelcalifornia.jpg\/250px-Hotelcalifornia.jpg",
+        "genre": "Rock"
+    },
+    {
+        "title": "Led Zeppelin IV",
+        "artist": "Led Zeppelin",
+        "release_date": "1971",
+        "cover": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/thumb\/f\/fa\/Zeppelin_IV.jpg\/330px-Zeppelin_IV.jpg",
+        "genre": "Hard Rock"
+    },
+    {
+        "title": "Rumours",
+        "artist": "Fleetwood Mac",
+        "release_date": "1977",
+        "cover": "https:\/\/upload.wikimedia.org\/wikipedia\/en\/f\/fb\/FMacRumours.PNG",
+        "genre": "Rock"
+    },
+    {
+        "title": "Born in the U.S.A.",
+        "artist": "Bruce Springsteen",
+        "release_date": "1984",
+        "cover": "https:\/\/upload.wikimedia.org\/wikipedia\/en\/f\/f8\/BornInTheUSAsinglecover.jpg",
+        "genre": "Rock"
+    },
+    {
+        "title": "Abbey Road",
+        "artist": "The Beatles",
+        "release_date": "1969",
+        "cover": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/thumb\/a\/a4\/The_Beatles_Abbey_Road_album_cover.jpg\/330px-The_Beatles_Abbey_Road_album_cover.jpg",
+        "genre": "Rock"
+    },
+    {
+        "title": "Nevermind",
+        "artist": "Nirvana",
+        "release_date": "1991",
+        "cover": "https:\/\/m.media-amazon.com\/images\/I\/61ZhsEYnSdL.jpg",
+        "genre": "Grunge"
+    },
+    {
+        "title": "The Miseducation of Lauryn Hill",
+        "artist": "Lauryn Hill",
+        "release_date": "1998",
+        "cover": "https:\/\/m.media-amazon.com\/images\/I\/91RwRgo+-gL.jpg",
+        "genre": "Neo Soul"
+    },
+    {
+        "title": "L'Amour Toujours",
+        "artist": "Gigi D'Agostino",
+        "release_date": "1999",
+        "cover": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcQ065ECodNs7N3-KdhO_gBFJEOI3EzJrdBnVA&s",
+        "genre": "Dance"
+    }
+]
